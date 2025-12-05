@@ -1,0 +1,16 @@
+scales: ['x2']
+
+model_type: 'CSPLIT'
+
+lr_folder: 'testing_data/LR/LRBI/'
+hr_folder: 'testing_data/HR/'
+checkpoint_folder: checkpoints\2X_IDRWKV_csplit_ft
+model:
+  name: IDRWKV
+  scale: 2
+  in_channels: 3
+  num_blocks: 3
+  hidden_rate: 3
+  embed_dim: 64
+  num_heads: 8
+  patch_size: 8
